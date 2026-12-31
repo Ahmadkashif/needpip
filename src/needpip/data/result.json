@@ -1,0 +1,36 @@
+{
+ "needpip": {
+  "named": 1343,
+  "right": 75.4,
+  "imported_needs": 919,
+  "found": 99.2,
+  "all_correct_projects": 45.6,
+  "projects_with_no_wrong_name": 47.2
+ },
+ "same_name": {
+  "named": 1317,
+  "right": 63.4,
+  "imported_needs": 919,
+  "found": 80.8,
+  "all_correct_projects": 23.2,
+  "projects_with_no_wrong_name": 26.0
+ },
+ "pipreqs_list": {
+  "named": 1313,
+  "right": 70.4,
+  "imported_needs": 919,
+  "found": 89.6,
+  "all_correct_projects": 35.2,
+  "projects_with_no_wrong_name": 38.4
+ },
+ "about": {
+  "projects": 250,
+  "declared": 1105,
+  "declared_and_in_index": 917,
+  "never_imported_as_far_as_any_way_can_tell": 186,
+  "lead_in_projects_with_no_wrong_name": [
+   5.2,
+   12.8
+  ]
+ }
+}
